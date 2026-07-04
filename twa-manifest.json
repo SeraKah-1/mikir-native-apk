@@ -1,0 +1,32 @@
+{
+  "packageId": "com.serakah1.mikir",
+  "host": "mikir.vercel.app",
+  "name": "Mikir — AI Study & Quiz App",
+  "launcherName": "Mikir",
+  "display": "standalone",
+  "themeColor": "#0F172A",
+  "navigationColor": "#0F172A",
+  "backgroundColor": "#0F172A",
+  "splashScreenFadeOutDuration": 300,
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "http://127.0.0.1:8080/icon-512.png",
+  "maskableIconUrl": "http://127.0.0.1:8080/icon-512.png",
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://mikir.vercel.app/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": false
+    },
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  }
+}

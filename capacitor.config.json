@@ -1,0 +1,10 @@
+{
+  "appId": "com.serakah1.mikir",
+  "appName": "Mikir",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
